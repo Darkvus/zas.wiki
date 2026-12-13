@@ -7,7 +7,7 @@ Type `file report` to find files with [Everything](https://www.voidtools.com/). 
 | Key | Action |
 |-----|--------|
 | `Enter` | Open the file |
-| Alternative action (`Ctrl+K`, see [[Actions-Menu]]) | Copy its path |
+| `Ctrl+Enter` (also in the [[Actions-Menu]]) | Copy its path |
 
 Without Everything, Zas shows a single result that opens the download page; nothing else breaks. Words that start with `-` or `/` are ignored, so they cannot act as switches of the client.
 

@@ -7,7 +7,7 @@ Escribe `file report` para buscar archivos con [Everything](https://www.voidtool
 | Tecla | Acción |
 |-------|--------|
 | `Enter` | Abrir el archivo |
-| Acción alternativa (`Ctrl+K`, mira [[Menú de acciones|Menu-de-acciones]]) | Copiar su ruta |
+| `Ctrl+Enter` (también en el [[Menú de acciones|Menu-de-acciones]]) | Copiar su ruta |
 
 Sin Everything, Zas muestra un único resultado que abre la página de descarga; nada más se rompe. Las palabras que empiezan por `-` o `/` se ignoran, para que no puedan actuar como opciones del cliente.
 
